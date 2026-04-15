@@ -1,7 +1,4 @@
-## Léo Mendes 👋
-
-<!--
-**lpmendes60/lpmendes60** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Léo Mendes 👋
 
 - 🛠️ Atualmente estou trabalhando em:  
   Construção e melhoria de ambientes baseados em Linux, com foco em administração de sistemas, automação e confiabilidade de infraestrutura.
@@ -20,4 +17,3 @@
 
 - ⚡ Curiosidade:  
   Combino habilidades técnicas com disciplina prática oriunda do tiro esportivo,  treinamentos de defesa pessoal, OSINT e CI
--->
