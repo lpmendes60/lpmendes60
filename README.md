@@ -13,7 +13,7 @@
   Networking avançado em Kubernetes, hardening de clusters e desenho de arquiteturas em nível de produção.
 
 - 📫 Como me encontrar:  
-  E-mail [lpmendes60@gmail.com] | Site: [leonardomendes.com]
+  E-mail - lpmendes60@gmail.com | Site: leonardomendes.com
 
 - ⚡ Curiosidade:  
   Combino habilidades técnicas com disciplina prática oriunda do tiro esportivo,  treinamentos de defesa pessoal, OSINT e CI
